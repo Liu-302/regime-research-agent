@@ -1,0 +1,39 @@
+### Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+### Environment and secrets
+.env
+.env.*
+!*.env.example
+
+### Logs
+logs/
+*.log
+
+### OS-specific files
+.DS_Store
+Thumbs.db
+
+### IDE / editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+### Jupyter
+.ipynb_checkpoints/
+
+### Generated data & reports
+data/regime_report_*.json
+reports/regime_report_*.md
+
+### Tooling / local metadata
+.cursor/
